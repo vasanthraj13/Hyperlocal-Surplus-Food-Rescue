@@ -1,0 +1,16 @@
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+**/.env*
+**/*.tsbuildinfo
+**/.DS_Store
+
+.catalystrc
+.agents/
+.build/
+.claude/
+agent/
+skills-lock.json
+react-app/.catalyst/reload-script.js
+react-app/.git/

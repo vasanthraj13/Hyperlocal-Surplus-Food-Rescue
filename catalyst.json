@@ -1,0 +1,22 @@
+{
+  "client": {
+    "source": "react-app",
+    "plugin": "catalyst-cli-plugin-react"
+  },
+  "functions": {
+    "targets": [
+      "savebite_api"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "slate": [
+    {
+      "name": "savebite",
+      "source": "react-app"
+    }
+  ],
+  "apig": {
+    "enabled": false
+  }
+}
